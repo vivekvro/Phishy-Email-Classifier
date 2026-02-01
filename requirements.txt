@@ -1,0 +1,14 @@
+kagglehub
+pydantic
+streamlit
+uvicorn
+fastapi
+python-multipart
+joblib
+tqdm
+rich
+loguru
+pandas
+numpy
+jupyter
+scikit-learn
